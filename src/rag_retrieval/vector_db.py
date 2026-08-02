@@ -1,12 +1,7 @@
-
 import os
-from collections.abc import Sequence
 
-from agents import Agent
 from chromadb import Client, HttpClient, QueryResult
-from chromadb.api.models.Collection import Collection
 
-from chroma_http_mcp import my_mcp
 
 
 class VectioDb:
