@@ -4,6 +4,11 @@ version = "0.1.0"
 requires-python = ">=3.14"
 dependencies = [
     "chromadb>=1.5.9",
+    "mcp>=1.28,<2",
+    "openai>=2.52.0",
+    "openai-agents>=0.19.2,<0.20",
+    "pydantic>=2.13.4",
+    "pydantic-settings>=2.14.2",
 ]
 
 [build-system]
@@ -19,4 +24,5 @@ dev = [
 
 [project.scripts]
 rpi = "rag_retrieval.cli:main"
+chroma_http_mcp="chroma_http_mcp.__main__:main"
 
