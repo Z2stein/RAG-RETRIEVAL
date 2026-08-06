@@ -15,7 +15,6 @@ def main() -> None:
     log.info("Tool started")
     model:LlmModel = LlmModel()
     v_db:VectioDb = VectioDb()
-
     question:str = input("whats the question?")
 #    vdb_context = v_db.ask(question)
  #   print(model.ask(vdb_context,question))
